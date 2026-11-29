@@ -1,7 +1,7 @@
 <div align="center">
   <img src="array.jpg" width="110" height="110" alt="Array"/>
   <br/><br/>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=50&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=850&height=50&lines=Array;" alt="Typing SVG"/></a>
+  <img src="assets/footer.svg" width="100%" alt=""/>
   <br/><br/>
   <img src="https://hits.sh/github.com/arraynothere.svg?style=flat-square&label=PROFILE+VIEWS&color=8B5CF6&labelColor=161b22" alt="Views"/>
   <img src="https://img.shields.io/badge/Online%20Everyday-success?style=flat-square&logo=git&logoColor=white" alt="Status"/>
@@ -85,8 +85,6 @@ buka buat kolaborasi, tinggal buka issue atau chat lewat sosial di bawah.
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
-  <img src="assets/footer.svg" width="100%" alt=""/>
-  <br/><br/>
   <img src="seven_unrow.jpg" width="230" height="230" alt="Seven"/>
   <br/><br/>
     <sub>Array with Seven Rules</sub>
