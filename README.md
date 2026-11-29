@@ -70,6 +70,6 @@ Buka buat kolaborasi. Tinggal buka issue atau chat lewat sosial di bawah.
 
 <img src="seven_unrow.jpg" width="200" alt="Seven"/>
 
-<sub>Array with Seven Rules</sub>
+<sub>Dah itu doang, selebihnya unjuk bakat 🗿 </sub>
 
 </div>
