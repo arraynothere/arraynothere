@@ -8,7 +8,7 @@
 
 <img src="https://hits.sh/github.com/arraynothere.svg?style=flat-square&label=PROFILE+VIEWS&color=8B5CF6&labelColor=161b22" alt="Views"/>
 <img src="https://img.shields.io/badge/Online%20Everyday-success?style=flat-square&logo=git&logoColor=white" alt="Status"/>
-<img src="https://img.shields.io/badge/Main%20Env-Termux-6D28D9?style=flat-square&logo=termux&logoColor=white" alt="Termux"/>
+<img src="https://img.shields.io/badge/Penyuka%20-Termux-6D28D9?style=flat-square&logo=termux&logoColor=white" alt="Termux"/>
 
 </div>
 
