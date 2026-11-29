@@ -17,17 +17,6 @@
 
 <div align="center">
 
-![Termux](https://img.shields.io/badge/Termux-121212?style=for-the-badge&logo=gnubash&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-</div>
-
-<div align="center">
-
 <img src="https://github-readme-stats.shion.dev/api?username=arraynothere&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&border_color=30363d&hide_border=false" height="185" alt="Stats"/>
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=arraynothere&layout=compact&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&border_color=30363d&hide_border=false" height="185" alt="Top Langs"/>
 <br/><br/>
