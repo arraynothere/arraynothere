@@ -1,34 +1,14 @@
 <div align="center">
   <img src="67b6c0ddfbfae1af0c2c3fe2352d2668.jpg" width="110" height="110" alt="Array"/>
   <br/><br/>
+
+  # about disini
+  
   <img src="https://hits.sh/github.com/arraynothere.svg?style=flat-square&label=PROFILE+VIEWS&color=8B5CF6&labelColor=161b22" alt="Views"/>
   <img src="https://img.shields.io/badge/Online%20Everyday-success?style=flat-square&logo=git&logoColor=white" alt="Status"/>
   <br/>
 
 <br/>
-
-<a id="about"></a>
-<img src="assets/t_about.svg" alt="" width="100%"/>
-
-<table>
-<tr>
-<td width="32%" align="center" valign="middle">
-  <img src="seven_row.jpg" width="230" alt="Array"/>
-</td>
-<td width="68%" valign="middle">
-
-yo! gw Array. gw ngerjain website, aplikasi Android, sama tools buat kebutuhan sendiri. hampir semuanya gw bikin langsung di HP, lewat Termux, Sketchware, AndroidIDE dan semacamnya. gw lebih suka bikin dari nol biar ngerti isinya.
-
-<br/><br/>
-
-**kek gini contoh nya**
-* **[Anoterra](https://github.com/arraynothere/Anoterra)** — *ini code editor GUI yg gwe buat make Python, coba aja cuma update nya palingan 1 tahun sekali 🦫*
-* **[sudotype](https://github.com/arraynothere/sudotype)** — *ini tools / library buat Typescript buat mempermudah aja gitu, cek aja*
-* **[terracl](https://github.com/arraynothere/terracl)** — *ini code editor basis CLI , ya gw bikin terinspirasi dari neovim & nano sih 🗿 klo yg ini gw buat pake RUST ye*
-
-</td>
-</tr>
-</table>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
